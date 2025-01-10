@@ -1,6 +1,6 @@
 Awks, thar be dragons, and anit patterns.
 
-Might be useful in certain contexts. Don't know what those use cases are yet.
+Might be useful in certain contexts. Don't know what those use cases are yet. Possible use if paired with a microsite UI in a single container.
 
 ## Status
 
