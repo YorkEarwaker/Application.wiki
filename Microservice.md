@@ -19,3 +19,5 @@ DONE
 ## References
 
 * Microservices [WP](https://en.wikipedia.org/wiki/Microservices)
+* Service mesh [WP](https://en.wikipedia.org/wiki/Service_mesh)
+
