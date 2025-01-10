@@ -1,5 +1,18 @@
-Awks
+Awks, thar be dragons, and anit patterns.
 
+Might be useful in certain contexts. Don't know what those use cases are yet.
+
+## Status
+
+TODO
+* <todo: review Eclipse MicroProfile >
+
+DONE
+* <done: n/a >
+
+## Specifications
+
+* Eclipse MicroProfile
 
 ## References
 
